@@ -1,5 +1,5 @@
 # YA_Brilliant
-Will be created by Yana Parsadanyan and Alyona Syryh.
+Will be created by [Yana Parsadanyan](https://github.com/pi18v-group-dynamics/YA_Brilliant/wiki/Yana-Parsadanyan) and [Alyona Syryh](https://github.com/pi18v-group-dynamics/YA_Brilliant/wiki/Alyona-Syryh).
 
 ## О приложении
 Продукт разрабатывается для удобного редактирования изображений различных форматов, а также его сохранения. 
